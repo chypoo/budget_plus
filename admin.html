@@ -193,14 +193,44 @@
                         </div>
 
                         <div class="form-group">
-                            <label>URL de l'image principale</label>
-                            <input type="text" id="image" placeholder="https://exemple.com/image.jpg">
-                            <small class="form-hint">Utilisez des services comme Imgur, Imgbb ou mettez l'URL d'une image</small>
+                            <label>📷 Image principale *</label>
+                            <input 
+                                type="file" 
+                                id="imageFile" 
+                                accept="image/*"
+                                onchange="previewImage(event, 'imagePreview')"
+                                required
+                            >
+                            <small class="form-hint">📱 Prenez une photo ou sélectionnez depuis votre galerie (max 5 Mo)</small>
+                            
+                            <!-- Aperçu de l'image -->
+                            <div id="imagePreview" class="image-preview"></div>
                         </div>
 
                         <div class="form-group">
-                            <label>Images supplémentaires (séparées par des virgules)</label>
-                            <input type="text" id="imagesSupp" placeholder="url1.jpg, url2.jpg, url3.jpg">
+                            <label>📸 Images supplémentaires (max 5)</label>
+                            <input 
+                                type="file" 
+                                id="imagesSupp" 
+                                accept="image/*"
+                                multiple
+                                onchange="previewMultipleImages(event)"
+                            >
+                            <small class="form-hint">Sélectionnez plusieurs photos pour créer une galerie</small>
+                            
+                            <!-- Aperçu des images supplémentaires -->
+                            <div id="imagesSuppPreview" class="images-preview-grid"></div>
+                        </div>
+
+                        <div class="upload-info">
+                            <h5>💡 Conseils pour de bonnes photos :</h5>
+                            <ul>
+                                <li>✓ Utilisez la lumière naturelle</li>
+                                <li>✓ Prenez des photos horizontales</li>
+                                <li>✓ Montrez tous les angles importants</li>
+                                <li>✓ Nettoyez l'espace avant la photo</li>
+                                <li>✓ Évitez le flash direct</li>
+                            </ul>
                         </div>
                     </div>
 
@@ -246,7 +276,7 @@
                         <button type="submit" class="btn-primary btn-large">
                             ✅ Ajouter le bien
                         </button>
-                        <button type="reset" class="btn-reset btn-large">
+                        <button type="reset" class="btn-reset btn-large" onclick="resetFormImages()">
                             ↺ Réinitialiser
                         </button>
                     </div>
@@ -281,7 +311,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2024 IMMOBILIER BUDGET PLUS - Panneau d'administration</p>
+            <p>&copy; 2026 IMMOBILIER BUDGET PLUS - Panneau d'administration</p>
         </div>
     </footer>
 
