@@ -314,7 +314,7 @@
                         <div class="contact-icon">📞</div>
                         <h4>Téléphone</h4>
                         <p><a href="tel:+21629842320">+216 29 842 320</a></p>
-                        <small>Disponible 7j/7 de 8h à 20h</small>
+                        <small>Disponible 7j/7 de 8h30 à 16h30</small>
                     </div>
                     
                     <div class="contact-card">
@@ -440,20 +440,31 @@
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li>📞 <a href="tel:+21629842320">+216 29 842 320</a></li>
+                        <li>📞 <a href="tel:+216842320">+216 29 842 320</a></li>
                         <li>📧 contact@immobilierbudgetplus.tn</li>
                         <li>📍 Tunis, Tunisie</li>
-                        <li>🕐 Lun-Dim: 8h30-16h30</li>
+                        <li>🕐 Lun-Dim: 8h-20h</li>
                     </ul>
                 </div>
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; 2026 IMMOBILIER BUDGET PLUS - Tous droits réservés</p>
+                <p>&copy; 2024 IMMOBILIER BUDGET PLUS - Tous droits réservés</p>
                 <p class="footer-dev">Site développé avec ❤️ pour votre succès</p>
             </div>
         </div>
     </footer>
+
+    <!-- Modal Galerie Plein Écran -->
+    <div id="galleryModal" class="gallery-modal" onclick="closeGalleryModal()">
+        <span class="gallery-close">&times;</span>
+        <img id="galleryModalImage" src="" alt="">
+        <div class="gallery-nav">
+            <button class="gallery-prev" onclick="event.stopPropagation(); prevGalleryImage()">‹</button>
+            <button class="gallery-next" onclick="event.stopPropagation(); nextGalleryImage()">›</button>
+        </div>
+        <div class="gallery-counter" id="galleryCounter"></div>
+    </div>
 
     <!-- Bouton WhatsApp flottant -->
     <a href="https://wa.me/21629842320?text=Bonjour,%20je%20souhaite%20des%20informations%20sur%20vos%20biens%20immobiliers" 
